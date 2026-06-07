@@ -1,0 +1,18 @@
+{
+  "name": "nursery-website",
+  "version": "1.0.0",
+  "description": "Nursery Website",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests configured\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sikarwaranand17/Nursery-Website.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
